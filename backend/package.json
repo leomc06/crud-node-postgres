@@ -1,0 +1,18 @@
+{
+  "name": "ultra-crud-project",
+  "version": "1.0.0",
+  "description": "CRUD Node.js + PostgreSQL",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js"
+  },
+  "keywords": [],
+  "author": "Leonardo",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
+    "express": "^4.21.2",
+    "pg": "^8.16.3"
+  }
+}
